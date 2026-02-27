@@ -1,0 +1,2 @@
+D:/ethno_cart/android/app/.cxx/RelWithDebInfo/49633c5q/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/ethno_cart/android/app/.cxx/RelWithDebInfo/49633c5q/armeabi-v7a/CMakeFiles/rebuild_cache.dir

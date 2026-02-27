@@ -1,0 +1,2 @@
+/Users/digixvalleypro/Desktop/mobile_projects/ethnocart_user/android/app/.cxx/RelWithDebInfo/1u6u2317/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/digixvalleypro/Desktop/mobile_projects/ethnocart_user/android/app/.cxx/RelWithDebInfo/1u6u2317/arm64-v8a/CMakeFiles/rebuild_cache.dir

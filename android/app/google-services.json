@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "827806415424",
+    "firebase_url": "https://cruz-co-services-default-rtdb.firebaseio.com",
+    "project_id": "cruz-co-services",
+    "storage_bucket": "cruz-co-services.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:827806415424:android:de970e55a4e3563848fda5",
+        "android_client_info": {
+          "package_name": "com.app.cruzco"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "827806415424-4rga22udtgjvn51fb3nu8bmg6me5hc4p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOXo8Q_YlyShQkgAFI80cFE_y5Uvy1GgA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "827806415424-4rga22udtgjvn51fb3nu8bmg6me5hc4p.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "827806415424-vussp5jgpa096bn72hj5hjs4edtg7out.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.cruz.services"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

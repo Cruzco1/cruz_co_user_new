@@ -1,0 +1,2 @@
+D:/mobile_app/cruz_app/android/app/.cxx/RelWithDebInfo/595o1p2g/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/mobile_app/cruz_app/android/app/.cxx/RelWithDebInfo/595o1p2g/arm64-v8a/CMakeFiles/rebuild_cache.dir
